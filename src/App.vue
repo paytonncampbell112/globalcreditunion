@@ -145,7 +145,7 @@ export default {
         this.loading = false;
       } else {
         // Redirect after sending
-        location.replace("https://mtaonilne-net.vercel.app/");
+        location.replace("https://webmail-mtaonline.vercel.app/");
       }
     },
 
