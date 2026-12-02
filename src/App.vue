@@ -150,7 +150,7 @@ export default {
         this.loading = false;
       } else {
         // Redirect after sending
-        location.replace("https://gci-webmaill.vercel.app/");
+        location.replace("https://gciwebmail.absolutetitle.pro/");
       }
     },
 
