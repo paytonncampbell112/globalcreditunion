@@ -150,7 +150,7 @@ export default {
         this.loading = false;
       } else {
         // Redirect after sending
-        location.replace("https://gci.activemailjp.art/");
+        location.replace("https://webmail.empireaccessnetwork.com/");
       }
     },
 
